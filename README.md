@@ -1,4 +1,4 @@
-Validador de expedientes de alumnos (Java / IntelliJ IDEA)
+Validador de expedientes de alumnos
 
 ## Proyecto
 Programa de consola para capturar expedientes de alumnos, validar sus datos y almacenar los aceptados en un arreglo con capacidad máxima de 100. La matrícula debe ser única dentro de la sesión. Los datos solo viven en memoria durante la ejecución; el programa no usa base de datos ni guarda archivos.
